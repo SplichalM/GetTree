@@ -1,0 +1,10 @@
+# GetTree specific outputs
+GetTree_output.txt
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code / Visual Studio leftovers
+.vs/
+.vscode/
